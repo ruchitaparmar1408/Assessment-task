@@ -61,3 +61,4 @@ Run the commands above on your machine and paste the actual collection count, va
 - Grounding DINO outputs need human quality review; prompt/category specificity matters.
 - Current custom CNN is an image-level multi-label baseline, not bounding-box detection training. A detector-specific head/loss would be required to optimize localization.
 - RAG uses lightweight annotation chunks and optional hosted synthesis; for larger datasets, add a persistent vector database and explicit provider tool-calling loop.
+"# Assessment-task" 
