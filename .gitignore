@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/images/
+data/annotations.json
+runs/
+artifacts/
+.env
